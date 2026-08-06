@@ -1,0 +1,104 @@
+Folder PATH listing for volume OS
+Volume serial number is 00000289 D07A:DCBB
+C:\USERS\S HEMANTH KUMAR\CHATGPT_CLONE\CHATGPT_CLONE\APP
+¦   config.py
+¦   main.py
+¦   __init__.py
+¦   
++---api
+¦   ¦   routes.py
+¦   ¦   __init__.py
+¦   ¦   
+¦   +---__pycache__
+¦           api.cpython-313.pyc
+¦           routes.cpython-313.pyc
+¦           __init__.cpython-313.pyc
+¦           
++---core
+¦       constants.py
+¦       exceptions.py
+¦       logger.py
+¦       security.py
+¦       settings.py
+¦       
++---database
+¦       base.py
+¦       models.py
+¦       session.py
+¦       
++---llm
+¦   ¦   llm_client.py
+¦   ¦   openrouter.py
+¦   ¦   __init__.py
+¦   ¦   
+¦   +---__pycache__
+¦           __init__.cpython-313.pyc
+¦           
++---managers
+¦       memory_manager.py
+¦       model_manager.py
+¦       session_manager.py
+¦       
++---memory
+¦       long_term.py
+¦       short_term.py
+¦       summarizer.py
+¦       
++---middleware
+¦       auth.py
+¦       logging.py
+¦       rate_limit.py
+¦       
++---models
+¦       fallback.py
+¦       providers.py
+¦       router.py
+¦       
++---prompts
+¦       rag_prompt.py
+¦       summarizer.py
+¦       system_prompt.py
+¦       tool_prompt.py
+¦       
++---repositories
+¦       chat_repository.py
+¦       memory_repository.py
+¦       user_repository.py
+¦       
++---schemas
+¦       chat.py
+¦       session.py
+¦       tool.py
+¦       user.py
+¦       
++---services
+¦   ¦   chat_service.py
+¦   ¦   memory_service.py
+¦   ¦   rag_service.py
+¦   ¦   tool_service.py
+¦   ¦   __init__.py
+¦   ¦   
+¦   +---__pycache__
+¦           chat_service.cpython-313.pyc
+¦           __init__.cpython-313.pyc
+¦           
++---tools
+¦       calculator.py
+¦       filesystem.py
+¦       registry.py
+¦       search.py
+¦       weather.py
+¦       
++---utils
+¦       helpers.py
+¦       serializers.py
+¦       token_counter.py
+¦       validatiors.py
+¦       
++---__pycache__
+        api.cpython-313.pyc
+        config.cpython-313.pyc
+        llm.cpython-313.pyc
+        main.cpython-313.pyc
+        __init__.cpython-313.pyc
+        
